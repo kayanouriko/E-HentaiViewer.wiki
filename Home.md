@@ -5,12 +5,12 @@
 由于新版网站将配置文件修改为云端配置(uconfig.php)，本应用尚未跟进该功能。\
 为了避免食用该应用时遇到各种问题，请先登陆自己的账号为表站/里站创建一份默认配置文件。\
 除去以下的配置可以修改，其他的尽量保持默认设置
-> Image Size Settings\
-> What categories would you like to show by default on the front page and in searches?\
-> Excluded Languages\
-> Excluded Uploaders\
-> Here you can choose and rename your favorite categories.\
-> You can also select your default sort order for galleries on your favorites page. Note that favorites added prior to the March 2016 revamp did not store a timestamp, and will use the gallery posted time regardless of this setting.
+* Image Size Settings
+* What categories would you like to show by default on the front page and in searches?
+* Excluded Languages
+* Excluded Uploaders
+* Here you can choose and rename your favorite categories.
+* You can also select your default sort order for galleries on your favorites page. Note that favorites added prior to the March 2016 revamp did not store a timestamp, and will use the gallery posted time regardless of this setting.
 # 账号问题、里站无法访问等
 目前应用采用iOS自带的cookie管理，所有应用登陆产生的问题应该是和浏览器登陆产生的问题是保持一致的
 1. igneous不存在\
