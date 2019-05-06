@@ -13,11 +13,11 @@
 > You can also select your default sort order for galleries on your favorites page. Note that favorites added prior to the March 2016 revamp did not store a timestamp, and will use the gallery posted time regardless of this setting.
 # 账号问题、里站无法访问等
 目前应用采用iOS自带的cookie管理，所有应用登陆产生的问题应该是和浏览器登陆产生的问题是保持一致的
-1. igneous不存在
+1. igneous不存在\
 先电脑登陆你的账号，查看cookie内容，如果igneous不存在，则账号为异常账号。\
 具体原因请查看[#350 (comment)](https://github.com/seven332/EhViewer/issues/350#issue-302915668)、[#295 (comment)](https://github.com/seven332/EhViewer/issues/295#issuecomment-402593907)
-2. 闪退+解析失败
-参考：[#43 (comment)](https://github.com/kayanouriko/E-HentaiViewer/issues/43#issuecomment-438585798)、(#42 (comment))[https://github.com/kayanouriko/E-HentaiViewer/issues/42#issuecomment-435727826]
-3. ip被ban（应用有提示处理）
+2. 闪退+解析失败\
+参考：[#43 (comment)](https://github.com/kayanouriko/E-HentaiViewer/issues/43#issuecomment-438585798)、[#42 (comment)](https://github.com/kayanouriko/E-HentaiViewer/issues/42#issuecomment-435727826)
+3. ip被ban（应用有提示处理）\
 大概率你用的工具是个公交车，更换即可。很多地方只要你登陆验证成功之后使用应用就不需要用科学姿势了（至少我这里是这样了）
 # 待补充
