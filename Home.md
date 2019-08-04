@@ -1,4 +1,4 @@
-# 编译方式
+# 安装方式
 * Xcode编译
 * 参考: [#20 (comment)](https://github.com/kayanouriko/E-HentaiViewer/issues/20#issuecomment-356925389)
 # 设置(暂时性)
